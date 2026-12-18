@@ -1,6 +1,6 @@
 
 import pytest
-from calculatrice import addition, division
+from calculatrice import addition, division, soustraction
 
 
 def test_addition():
